@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happiest Birthday Jaaanuuuu&lt;3 🎀</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fredoka, Quicksand, Pacifico, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600;700&family=Pacifico&family=Quicksand:wght@500;600;700&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kittyPinkLight: '#FFF0F5',
+            kittyPink: '#FFE1EC',
+            kittyPinkMid: '#FFB7C5',
+            kittyPinkHot: '#FF69B4',
+            kittyCream: '#FFFDF9',
+            kittyRed: '#FF2A55',
+            kittyGold: '#FFD166',
+            kittyBrown: '#5C3A45'
+          },
+          fontFamily: {
+            fredoka: ['Fredoka', 'sans-serif'],
+            quicksand: ['Quicksand', 'sans-serif'],
+            pacifico: ['Pacifico', 'cursive'],
+            caveat: ['Caveat', 'cursive'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Kawaii Hello Kitty Styling & Animations */
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #FFF0F5;
+      color: #5C3A45;
+      overflow-x: hidden;
+      /* Repeating kawaii pastel pink polka dot background pattern */
+      background-image: 
+        radial-gradient(#FFB7C5 2.5px, transparent 2.5px),
+        radial-gradient(#FFD1DC 2.5px, #FFF5F8 2.5px);
+      background-size: 40px 40px;
+      background-position: 0 0, 20px 20px;
+    }
+
+    /* Lace scalloped border card */
+    .lace-card {
+      background: #FFFDF9;
+      border: 4px solid #FFB7C5;
+      box-shadow: 
+        0 12px 30px -5px rgba(255, 105, 180, 0.25),
+        0 0 0 6px #FFFDF9,
+        0 0 0 9px #FFD1DC;
+      position: relative;
+    }
+
+    /* Soft kawaii cherry red button */
+    .kawaii-btn {
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 5px 0 #D91E48, 0 8px 15px rgba(255, 42, 85, 0.3);
+    }
+    .kawaii-btn:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 7px 0 #D91E48, 0 12px 20px rgba(255, 42, 85, 0.35);
+    }
+    .kawaii-btn:active {
+      transform: translateY(3px) scale(0.98);
+      box-shadow: 0 2px 0 #D91E48, 0 4px 8px rgba(255, 42, 85, 0.25);
+    }
+
+    .kawaii-btn-pink {
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 4px 0 #E05297, 0 6px 12px rgba(255, 105, 180, 0.25);
+    }
+    .kawaii-btn-pink:hover {
+      transform: translateY(-2px);
+    }
+    .kawaii-btn-pink:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 #E05297;
+    }
+
+    /* Envelope Opening Animations */
+    .envelope-wrapper {
+      perspective: 1200px;
+    }
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 30;
+    }
+    .envelope-open .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 5;
+    }
+    .envelope-bow {
+      transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s ease;
+    }
+    .envelope-open .envelope-bow {
+      transform: scale(1.3) rotate(15deg);
+      opacity: 0;
+    }
+    .envelope-letter {
+      transition: transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) 0.3s;
+    }
+    .envelope-open .envelope-letter {
+      transform: translateY(-95px);
+    }
+
+    /* Mascot Idle Animations */
+    @keyframes floatBob {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(1.5deg); }
+    }
+    .mascot-bob {
+      animation: floatBob 3.2s ease-in-out infinite;
+    }
+
+    @keyframes blinkEyes {
+      0%, 92%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.1); }
+    }
+    .kitty-eye {
+      transform-origin: center;
+      animation: blinkEyes 4s infinite;
+    }
+
+    @keyframes pulseHeart {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+    .heart-pulse {
+      animation: pulseHeart 1.6s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    /* Candle Flame Flicker */
+    @keyframes flameFlicker {
+      0%, 100% { transform: scale(1) rotate(-2deg); opacity: 1; }
+      25% { transform: scale(1.08, 0.94) rotate(2deg); opacity: 0.92; }
+      50% { transform: scale(0.95, 1.06) rotate(-1deg); opacity: 1; }
+      75% { transform: scale(1.04, 0.96) rotate(3deg); opacity: 0.95; }
+    }
+    .candle-flame {
+      transform-origin: bottom center;
+      animation: flameFlicker 0.9s infinite ease-in-out;
+      cursor: pointer;
+    }
+
+    /* Smoke Puff Animation */
+    @keyframes smokeRise {
+      0% { transform: translateY(0) scale(0.5); opacity: 0.8; }
+      100% { transform: translateY(-35px) scale(1.8); opacity: 0; }
+    }
+    .smoke-puff {
+      animation: smokeRise 1.2s ease-out forwards;
+    }
+
+    /* Floating Background Elements */
+    @keyframes floatUpSlow {
+      0% { transform: translateY(105vh) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.75; }
+      90% { opacity: 0.75; }
+      100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+    }
+    .bg-floater {
+      position: fixed;
+      pointer-events: none;
+      z-index: 0;
+      animation: floatUpSlow linear infinite;
+    }
+
+    /* Music Note Dance */
+    @keyframes noteBounce {
+      0%, 100% { transform: translateY(0) rotate(-8deg); }
+      50% { transform: translateY(-6px) rotate(8deg); }
+    }
+    .music-playing .note-icon {
+      animation: noteBounce 0.7s ease-in-out infinite;
+    }
+
+    /* Coupon Card Flip / Pop */
+    .coupon-card {
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+    }
+    .coupon-card:hover {
+      transform: translateY(-5px) rotate(-1deg);
+    }
+    .coupon-card.revealed {
+      background: linear-gradient(135deg, #FFFDF9 0%, #FFE4EE 55%, #FFF0F5 100%);
+      border-color: #FF69B4;
+      box-shadow: 0 6px 20px rgba(255, 105, 180, 0.25);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF0F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #FFB7C5;
+      border-radius: 9999px;
+      border: 2px solid #FFF0F5;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF69B4;
+    }
+  </style>
+</head>
+<body class="min-h-screen relative selection:bg-kittyPinkHot selection:text-white">
+
+  <!-- Ambient Floating Kawaii Particles Container -->
+  <div id="floating-bg" aria-hidden="true"></div>
+
+  <!-- Confetti Canvas Overlay -->
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+  <!-- Toast Notification Banner -->
+  <div id="kawaii-toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 bg-kittyCream border-2 border-kittyRed text-kittyBrown px-5 py-2.5 rounded-full shadow-lg font-fredoka font-medium text-sm sm:text-base flex items-center gap-2 transition-all duration-300 opacity-0 -translate-y-6 pointer-events-none">
+    <span id="toast-icon">🎀</span>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- Temporary Floating Export Button (Removed automatically in downloaded HTML) -->
+  <button
+    id="export-final-html-btn"
+    type="button"
+    onclick="exportFinalHtml()"
+    class="fixed bottom-4 right-4 z-50 kawaii-btn-pink bg-gradient-to-r from-[#FF69B4] to-[#FF2A55] text-white font-fredoka font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-full border-2 border-white shadow-xl flex items-center gap-2 hover:scale-105 transition-transform"
+    title="Download a publish-ready index.html with all your photos permanently baked in"
+  >
+    <span>💾</span>
+    <span>Download Final HTML</span>
+  </button>
+
+  <!-- =========================================================
+       INTRO SCREEN: RED-BOW SEALED ENVELOPE
+  ========================================================== -->
+  <section id="intro-screen" class="fixed inset-0 z-40 flex flex-col items-center justify-center p-4 bg-gradient-to-b from-[#FFF0F5] via-[#FFE1EC] to-[#FFD1DC] transition-all duration-700">
+    <!-- Top Sparkle Header -->
+    <div class="text-center mb-6 sm:mb-8 animate-bounce">
+      <span class="inline-block bg-kittyCream/90 text-kittyRed font-fredoka font-semibold px-4 py-1.5 rounded-full text-xs sm:text-sm shadow-sm border border-kittyPinkMid">
+        ✨ Special Delivery For <span class="gf-name-display font-bold">My Jaanuuuu</span> ✨
+      </span>
+    </div>
+
+    <!-- Interactive Envelope Container -->
+    <div id="envelope-container" class="envelope-wrapper relative w-full max-w-[350px] sm:max-w-[420px] h-[240px] sm:h-[280px] cursor-pointer select-none group" onclick="openEnvelope()">
+      
+      <!-- Back of Envelope -->
+      <div class="absolute inset-0 bg-[#FFB7C5] rounded-3xl shadow-2xl border-4 border-white"></div>
+
+      <!-- Inner Peek Letter -->
+      <div class="envelope-letter absolute left-4 right-4 top-4 bottom-4 bg-kittyCream rounded-2xl border-2 border-kittyPinkMid p-4 flex flex-col items-center justify-start shadow-md z-10">
+        <span class="text-2xl mb-1">🎂</span>
+        <p class="font-pacifico text-kittyRed text-lg sm:text-xl">Happy Birthday!</p>
+        <p class="font-caveat text-kittyBrown text-lg">A special wish inside for you...</p>
+      </div>
+
+      <!-- Envelope Left & Right Flaps (SVG) -->
+      <svg class="absolute inset-0 w-full h-full z-20 rounded-3xl overflow-hidden pointer-events-none" viewBox="0 0 400 260" preserveAspectRatio="none">
+        <!-- Left triangle -->
+        <polygon points="0,0 205,140 0,260" fill="#FFE1EC" />
+        <!-- Right triangle -->
+        <polygon points="400,0 195,140 400,260" fill="#FFD1DC" />
+        <!-- Bottom pocket triangle -->
+        <polygon points="0,260 200,125 400,260" fill="#FFFDF9" stroke="#FFB7C5" stroke-width="3" />
+      </svg>
+
+      <!-- Top Envelope Flap -->
+      <div class="envelope-flap absolute inset-x-0 top-0 h-[155px] sm:h-[175px] pointer-events-none">
+        <svg class="w-full h-full drop-shadow-md" viewBox="0 0 400 160" preserveAspectRatio="none">
+          <path d="M 0,0 L 400,0 L 200,150 Z" fill="#FF9EBB" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <!-- Signature Cherry Red Bow Seal -->
+      <div class="envelope-bow absolute left-1/2 top-[115px] sm:top-[132px] -translate-x-1/2 -translate-y-1/2 z-40 group-hover:scale-110 transition-transform duration-300">
+        <svg width="104" height="72" viewBox="0 0 120 80" class="drop-shadow-lg">
+          <!-- Left bow loop -->
+          <path d="M55,40 C25,5 4,15 8,40 C12,65 25,75 55,40 Z" fill="#FF2A55" stroke="#5C3A45" stroke-width="4" stroke-linejoin="round"/>
+          <!-- Right bow loop -->
+          <path d="M65,40 C95,5 116,15 112,40 C108,65 95,75 65,40 Z" fill="#FF2A55" stroke="#5C3A45" stroke-width="4" stroke-linejoin="round"/>
+          <!-- Inner highlights -->
+          <ellipse cx="26" cy="30" rx="8" ry="5" fill="#FF6B8A" opacity="0.7" transform="rotate(-15 26 30)"/>
+          <ellipse cx="94" cy="30" rx="8" ry="5" fill="#FF6B8A" opacity="0.7" transform="rotate(15 94 30)"/>
+          <!-- Center knot -->
+          <ellipse cx="60" cy="40" rx="14" ry="12" fill="#FF2A55" stroke="#5C3A45" stroke-width="4"/>
+          <ellipse cx="56" cy="35" rx="4" ry="3" fill="#FF8DA5" opacity="0.8"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Tap Prompt Button -->
+    <button onclick="openEnvelope()" class="kawaii-btn mt-8 bg-kittyRed text-white font-fredoka font-semibold text-base sm:text-lg px-7 py-3.5 rounded-full flex items-center gap-2.5 border-2 border-white">
+      <span>Tap to Open Your Birthday Surprise!</span>
+      <span class="text-xl">💌</span>
+    </button>
+    <p class="mt-3 text-kittyBrown/80 font-quicksand font-semibold text-xs sm:text-sm">
+      (Turn up your volume for a sweet music box melody 🎶)
+    </p>
+  </section>
+
+  <!-- =========================================================
+       MAIN BIRTHDAY E-CARD EXPERIENCE
+  ========================================================== -->
+  <main id="main-card" class="hidden opacity-0 transition-opacity duration-700 relative z-10 pb-20">
+    
+    <!-- Top Floating Kawaii Control Bar -->
+    <header id="top-controls" class="sticky top-0 z-30 backdrop-blur-md bg-kittyCream/85 border-b-2 border-kittyPinkMid px-3 sm:px-6 py-2.5 shadow-sm">
+      <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-end gap-2">
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Music Box Toggle -->
+          <button id="music-toggle-btn" onclick="toggleMusicBox()" class="kawaii-btn-pink bg-kittyPink text-kittyBrown hover:bg-kittyPinkMid font-fredoka font-semibold text-xs sm:text-sm px-3.5 py-2 rounded-full border-2 border-white flex items-center gap-1.5" title="Toggle Birthday Music Box">
+            <span class="note-icon inline-block">🎵</span>
+            <span id="music-btn-label">Play Music</span>
+          </button>
+
+          <!-- Presentation / Fullscreen Mode Toggle -->
+          <button id="fullscreen-btn" onclick="togglePresentationMode()" class="kawaii-btn-pink bg-kittyRed text-white font-fredoka font-semibold text-xs sm:text-sm px-3.5 py-2 rounded-full border-2 border-white flex items-center gap-1.5">
+            <span id="fs-icon">✨</span>
+            <span id="fs-label">Fullscreen</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Stack -->
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 space-y-10 sm:space-y-14">
+
+      <!-- 1. HERO BANNER & CUSTOM KAWAII WHITE KITTY MASCOT -->
+      <section class="lace-card rounded-[2rem] p-6 sm:p-10 text-center relative overflow-hidden">
+        <!-- Decorative Corner Bows -->
+        <div class="absolute top-3 left-4 text-2xl opacity-85 select-none">🎀</div>
+        <div class="absolute top-3 right-4 text-2xl opacity-85 select-none">🎀</div>
+
+        <!-- Celebration Pill -->
+        <div class="inline-flex items-center gap-2 bg-kittyPinkLight border-2 border-kittyPinkMid px-4 py-1 rounded-full text-kittyRed font-fredoka font-semibold text-xs sm:text-sm mb-4">
+          <span>🎂</span>
+          <span>IT'S YOUR SPECIAL DAY!</span>
+          <span>🎂</span>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="font-pacifico text-3xl sm:text-5xl text-kittyRed drop-shadow-sm leading-tight mb-4">
+          Happiest Birthday Jaaanuuuu&lt;3
+        </h1>
+
+        <!-- Custom Animated Kawaii White Kitty Mascot SVG -->
+        <div class="relative mx-auto w-56 sm:w-64 h-56 sm:h-64 flex items-center justify-center my-2 mascot-bob select-none">
+          <svg viewBox="0 0 240 240" class="w-full h-full drop-shadow-md" xmlns="http://www.w3.org/2000/svg">
+            <!-- Soft Pink Glow Halo -->
+            <circle cx="120" cy="122" r="96" fill="#FFE1EC" opacity="0.65" />
+
+            <!-- Floating Hearts -->
+            <g class="heart-pulse">
+              <path d="M40,68 C40,61 30,61 30,68 C30,74 40,81 40,81 C40,81 50,74 50,68 C50,61 40,61 40,68 Z" fill="#FF2A55"/>
+            </g>
+            <g class="heart-pulse" style="animation-delay: 0.6s;">
+              <path d="M202,64 C202,58 193,58 193,64 C193,69 202,75 202,75 C202,75 211,69 211,64 C211,58 202,58 202,64 Z" fill="#FF69B4"/>
+            </g>
+
+            <!-- Kitty Body (Pink Overalls Dress) -->
+            <path d="M78,155 C72,188 76,208 120,208 C164,208 168,188 162,155 Z" fill="#FF69B4" stroke="#5C3A45" stroke-width="5" stroke-linejoin="round"/>
+            <!-- White Shirt Collar -->
+            <path d="M88,154 Q120,168 152,154" fill="#FFFDF9" stroke="#5C3A45" stroke-width="4" stroke-linecap="round"/>
+            <!-- Cute Feet -->
+            <ellipse cx="95" cy="206" rx="18" ry="11" fill="#FFFDF9" stroke="#5C3A45" stroke-width="4.5"/>
+            <ellipse cx="145" cy="206" rx="18" ry="11" fill="#FFFDF9" stroke="#5C3A45" stroke-width="4.5"/>
+
+            <!-- Left Arm -->
+            <ellipse cx="70" cy="170" rx="14" ry="20" transform="rotate(28 70 170)" fill="#FFFDF9" stroke="#5C3A45" stroke-width="4.5"/>
+            <!-- Right Arm holding Cupcake -->
+            <ellipse cx="168" cy="166" rx="14" ry="20" transform="rotate(-32 168 166)" fill="#FFFDF9" stroke="#5C3A45" stroke-width="4.5"/>
+
+            <!-- Strawberry Cupcake -->
+            <g transform="translate(158, 134)">
+              <!-- Wrapper -->
+              <polygon points="8,24 36,24 32,44 12,44" fill="#FFB7C5" stroke="#5C3A45" stroke-width="3" stroke-linejoin="round"/>
+              <line x1="16" y1="24" x2="17" y2="44" stroke="#5C3A45" stroke-width="2" opacity="0.4"/>
+              <line x1="28" y1="24" x2="27" y2="44" stroke="#5C3A45" stroke-width="2" opacity="0.4"/>
+              <!-- Frosting -->
+              <path d="M5,24 C2,14 14,8 22,8 C30,8 42,14 39,24 Z" fill="#FFFDF9" stroke="#5C3A45" stroke-width="3" stroke-linejoin="round"/>
+              <!-- Strawberry on top -->
+              <circle cx="22" cy="7" r="6" fill="#FF2A55" stroke="#5C3A45" stroke-width="2.5"/>
+              <path d="M20,1 L22,4 L25,1" fill="none" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+
+            <!-- Kitty Ears -->
+            <path d="M62,92 C54,58 76,52 94,68 Z" fill="#FFFDF9" stroke="#5C3A45" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M178,92 C186,58 164,52 146,68 Z" fill="#FFFDF9" stroke="#5C3A45" stroke-width="5" stroke-linejoin="round"/>
+
+            <!-- Kitty Head -->
+            <ellipse cx="120" cy="112" rx="68" ry="54" fill="#FFFDF9" stroke="#5C3A45" stroke-width="5"/>
+
+            <!-- Signature Cherry Red Bow on Left Ear -->
+            <g transform="translate(152, 72) rotate(18)">
+              <!-- Left Bow Loop -->
+              <path d="M-4,0 C-18,-20 -34,-12 -30,2 C-26,16 -12,18 -4,0 Z" fill="#FF2A55" stroke="#5C3A45" stroke-width="4" stroke-linejoin="round"/>
+              <!-- Right Bow Loop -->
+              <path d="M4,0 C18,-20 34,-12 30,2 C26,16 12,18 4,0 Z" fill="#FF2A55" stroke="#5C3A45" stroke-width="4" stroke-linejoin="round"/>
+              <!-- Center Knot -->
+              <circle cx="0" cy="0" r="8.5" fill="#FF2A55" stroke="#5C3A45" stroke-width="4"/>
+              <circle cx="-2.5" cy="-2.5" r="2.2" fill="#FF8DA5" opacity="0.85"/>
+            </g>
+
+            <!-- Whiskers -->
+            <g stroke="#5C3A45" stroke-width="3.5" stroke-linecap="round">
+              <line x1="42" y1="108" x2="64" y2="110"/>
+              <line x1="39" y1="120" x2="63" y2="119"/>
+              <line x1="44" y1="132" x2="66" y2="128"/>
+              <line x1="198" y1="108" x2="176" y2="110"/>
+              <line x1="201" y1="120" x2="177" y2="119"/>
+              <line x1="196" y1="132" x2="174" y2="128"/>
+            </g>
+
+            <!-- Soft Blush Cheeks -->
+            <ellipse cx="86" cy="128" rx="11" ry="6.5" fill="#FFB7C5" opacity="0.75"/>
+            <ellipse cx="154" cy="128" rx="11" ry="6.5" fill="#FFB7C5" opacity="0.75"/>
+
+            <!-- Blinking Eyes -->
+            <g class="kitty-eye">
+              <ellipse cx="94" cy="116" rx="6.5" ry="9" fill="#5C3A45"/>
+              <ellipse cx="146" cy="116" rx="6.5" ry="9" fill="#5C3A45"/>
+              <circle cx="92" cy="113" r="2.2" fill="#FFFFFF"/>
+              <circle cx="144" cy="113" r="2.2" fill="#FFFFFF"/>
+            </g>
+
+            <!-- Cute Golden Yellow Button Nose -->
+            <ellipse cx="120" cy="125" rx="7.5" ry="5.5" fill="#FFD166" stroke="#5C3A45" stroke-width="3"/>
+          </svg>
+        </div>
+
+        <p class="font-quicksand font-semibold text-kittyBrown/90 text-sm sm:text-base max-w-md mx-auto">
+          Sending you a million warm hugs, strawberry kisses, and all the sweetest moments in the world today! 🎀💖
+        </p>
+      </section>
+
+      <!-- 2. INTERACTIVE STRAWBERRY BIRTHDAY CAKE WITH BLOWABLE CANDLES -->
+      <section class="lace-card rounded-[2rem] p-6 sm:p-10 text-center">
+        <div class="inline-block bg-kittyPinkLight text-kittyRed font-fredoka font-semibold px-4 py-1 rounded-full text-xs sm:text-sm border border-kittyPinkMid mb-2">
+          ✨ Make A Birthday Wish ✨
+        </div>
+        <h3 class="font-fredoka font-bold text-2xl sm:text-3xl text-kittyBrown mb-2">
+          Blow Out Your Birthday Candles!
+        </h3>
+        <p id="cake-instruction" class="font-quicksand font-semibold text-sm sm:text-base text-kittyBrown/80 mb-4">
+          Tap each candle flame or press the button below to make your wish come true! 🎂
+        </p>
+
+        <!-- Revealed Wish Banner (Hidden until all candles blown out) -->
+        <div id="wish-revealed-banner" class="hidden transform transition-all duration-500 scale-95 opacity-0 mb-6 bg-gradient-to-r from-[#FFE1EC] via-[#FFFDF9] to-[#FFD1DC] border-2 border-kittyRed rounded-2xl p-4 shadow-md">
+          <p class="font-pacifico text-2xl sm:text-3xl text-kittyRed mb-1">
+            happiest birthday Meri Jaaan
+          </p>
+          <p class="font-quicksand font-bold text-kittyBrown text-sm sm:text-base">
+            May every single dream and wish in your heart come true this year! 💖
+          </p>
+        </div>
+
+        <!-- Interactive Multi-Tiered Strawberry Birthday Cake SVG -->
+        <div class="relative mx-auto w-full max-w-[340px] sm:max-w-[380px] select-none my-2">
+          <svg id="birthday-cake-svg" viewBox="0 0 360 290" class="w-full h-auto drop-shadow-md">
+            <!-- Cake Stand Plate -->
+            <ellipse cx="180" cy="265" rx="155" ry="16" fill="#FFFDF9" stroke="#FFB7C5" stroke-width="4.5"/>
+            <rect x="155" y="265" width="50" height="14" rx="4" fill="#FFE1EC" stroke="#FFB7C5" stroke-width="3"/>
+            <ellipse cx="180" cy="280" rx="65" ry="8" fill="#FFB7C5" opacity="0.65"/>
+
+            <!-- Bottom Tier (Strawberry Pink) -->
+            <rect x="55" y="185" width="250" height="76" rx="18" fill="#FFB7C5" stroke="#5C3A45" stroke-width="4"/>
+            <!-- Cream Frosting Drips on Bottom Tier -->
+            <path d="M55 198 Q75 215 95 198 Q115 218 135 198 Q155 215 175 198 Q195 218 215 198 Q235 215 255 198 Q275 216 305 198 L305 188 C305 182, 55 182, 55 188 Z" fill="#FFFDF9" stroke="#5C3A45" stroke-width="3.5" stroke-linejoin="round"/>
+            <!-- Cute Polka Dots on Bottom Tier -->
+            <circle cx="95" cy="235" r="5" fill="#FFFDF9"/>
+            <circle cx="140" cy="240" r="5" fill="#FF2A55"/>
+            <circle cx="180" cy="234" r="6" fill="#FFD166"/>
+            <circle cx="220" cy="240" r="5" fill="#FF2A55"/>
+            <circle cx="265" cy="235" r="5" fill="#FFFDF9"/>
+
+            <!-- Top Tier (Creamy Vanilla & Red Bow Band) -->
+            <rect x="95" y="115" width="170" height="70" rx="16" fill="#FFFDF9" stroke="#5C3A45" stroke-width="4"/>
+            <!-- Cherry Red Ribbon Band -->
+            <rect x="97" y="158" width="166" height="16" fill="#FF2A55"/>
+            <!-- Mini Cherry Red Bow Emblem on Cake Front -->
+            <g transform="translate(180, 166) scale(0.45)">
+              <path d="M-4,0 C-18,-20 -34,-12 -30,2 C-26,16 -12,18 -4,0 Z" fill="#FF2A55" stroke="#5C3A45" stroke-width="4"/>
+              <path d="M4,0 C18,-20 34,-12 30,2 C26,16 12,18 4,0 Z" fill="#FF2A55" stroke="#5C3A45" stroke-width="4"/>
+              <circle cx="0" cy="0" r="8" fill="#FF2A55" stroke="#5C3A45" stroke-width="4"/>
+            </g>
+
+            <!-- Cute Strawberries on Cake -->
+            <g transform="translate(115, 112)">
+              <circle cx="0" cy="0" r="9.5" fill="#FF2A55" stroke="#5C3A45" stroke-width="2.5"/>
+              <path d="M-3 -9 L0 -5 L4 -10" fill="none" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(245, 112)">
+              <circle cx="0" cy="0" r="9.5" fill="#FF2A55" stroke="#5C3A45" stroke-width="2.5"/>
+              <path d="M-3 -9 L0 -5 L4 -10" fill="none" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+
+            <!-- 3 Interactive Candles -->
+            <!-- Candle 1 (Left) -->
+            <g class="candle-group cursor-pointer" onclick="blowSingleCandle(0)">
+              <rect x="132" y="72" width="12" height="43" rx="5" fill="#FFE1EC" stroke="#5C3A45" stroke-width="3"/>
+              <line x1="132" y1="84" x2="144" y2="90" stroke="#FF69B4" stroke-width="3"/>
+              <line x1="132" y1="98" x2="144" y2="104" stroke="#FF69B4" stroke-width="3"/>
+              <line x1="138" y1="66" x2="138" y2="72" stroke="#5C3A45" stroke-width="2.5"/>
+              <g id="flame-0" class="candle-flame">
+                <path d="M138 40 C129 52, 130 65, 138 66 C146 65, 147 52, 138 40 Z" fill="#FFD166" stroke="#FF2A55" stroke-width="2"/>
+                <ellipse cx="138" cy="58" rx="3" ry="5" fill="#FFFDF9"/>
+              </g>
+              <g id="smoke-0"></g>
+            </g>
+
+            <!-- Candle 2 (Center) -->
+            <g class="candle-group cursor-pointer" onclick="blowSingleCandle(1)">
+              <rect x="174" y="64" width="12" height="51" rx="5" fill="#FFF0F5" stroke="#5C3A45" stroke-width="3"/>
+              <line x1="174" y1="76" x2="186" y2="82" stroke="#FF2A55" stroke-width="3"/>
+              <line x1="174" y1="90" x2="186" y2="96" stroke="#FF2A55" stroke-width="3"/>
+              <line x1="174" y1="104" x2="186" y2="110" stroke="#FF2A55" stroke-width="3"/>
+              <line x1="180" y1="58" x2="180" y2="64" stroke="#5C3A45" stroke-width="2.5"/>
+              <g id="flame-1" class="candle-flame">
+                <path d="M180 32 C171 44, 172 57, 180 58 C188 57, 189 44, 180 32 Z" fill="#FFD166" stroke="#FF2A55" stroke-width="2"/>
+                <ellipse cx="180" cy="50" rx="3" ry="5" fill="#FFFDF9"/>
+              </g>
+              <g id="smoke-1"></g>
+            </g>
+
+            <!-- Candle 3 (Right) -->
+            <g class="candle-group cursor-pointer" onclick="blowSingleCandle(2)">
+              <rect x="216" y="72" width="12" height="43" rx="5" fill="#FFE1EC" stroke="#5C3A45" stroke-width="3"/>
+              <line x1="216" y1="84" x2="228" y2="90" stroke="#FF69B4" stroke-width="3"/>
+              <line x1="216" y1="98" x2="228" y2="104" stroke="#FF69B4" stroke-width="3"/>
+              <line x1="222" y1="66" x2="222" y2="72" stroke="#5C3A45" stroke-width="2.5"/>
+              <g id="flame-2" class="candle-flame">
+                <path d="M222 40 C213 52, 214 65, 222 66 C230 65, 231 52, 222 40 Z" fill="#FFD166" stroke="#FF2A55" stroke-width="2"/>
+                <ellipse cx="222" cy="58" rx="3" ry="5" fill="#FFFDF9"/>
+              </g>
+              <g id="smoke-2"></g>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Blow / Relight Action Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-4">
+          <button id="blow-candles-btn" onclick="blowAllCandles()" class="kawaii-btn bg-kittyRed text-white font-fredoka font-semibold text-base sm:text-lg px-6 py-3 rounded-full border-2 border-white flex items-center gap-2">
+            <span>🌬️</span>
+            <span>Make a Wish & Blow Candles!</span>
+          </button>
+          <button id="relight-candles-btn" onclick="relightCandles()" class="hidden kawaii-btn-pink bg-kittyPink text-kittyBrown font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full border-2 border-white flex items-center gap-1.5">
+            <span>🕯️</span>
+            <span>Relight Candles</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2.5. OUR CUTE MEMORIES GALLERY (15 POLAROID SLOTS) -->
+      <section id="memories-gallery-section" class="lace-card rounded-[2rem] p-6 sm:p-10 relative">
+        <!-- Decorative Top Bow Badge -->
+        <div class="flex justify-center -mt-11 sm:-mt-14 mb-4">
+          <div class="bg-kittyCream px-4 py-1 rounded-full border-4 border-kittyPinkMid shadow-sm">
+            <span class="text-3xl">📸</span>
+          </div>
+        </div>
+
+        <div class="text-center mb-6">
+          <span class="inline-block bg-kittyPinkLight text-kittyRed font-fredoka font-semibold px-4 py-1 rounded-full text-xs sm:text-sm border border-kittyPinkMid mb-2">
+            ✨ Scrapbook Of Her ✨
+          </span>
+          <h3 class="font-pacifico text-2xl sm:text-3xl text-kittyRed mb-2">
+            Some Jhalaks of My Jaanu😭💗🧿
+          </h3>
+
+          <!-- Hidden File Inputs for Multi-Upload & Single Slot Replace -->
+          <input id="gallery-multi-input" type="file" accept="image/*" multiple class="hidden" onchange="handleGalleryMultiUpload(event)" />
+          <input id="gallery-single-input" type="file" accept="image/*" class="hidden" onchange="handleGallerySingleUpload(event)" />
+        </div>
+
+        <!-- Responsive Polaroid Grid: 2 columns on mobile, 5 columns on desktop -->
+        <div id="memories-gallery-grid" class="grid grid-cols-2 md:grid-cols-5 gap-3 sm:gap-4 pt-2">
+          <!-- 15 Polaroid slots rendered dynamically via JavaScript -->
+        </div>
+      </section>
+
+      <!-- 3. HEARTFELT HANDWRITTEN LOVE LETTER CARD -->
+      <section class="lace-card rounded-[2rem] p-6 sm:p-10 relative">
+        <!-- Decorative Top Bow Badge -->
+        <div class="flex justify-center -mt-11 sm:-mt-14 mb-4">
+          <div class="bg-kittyCream px-4 py-1 rounded-full border-4 border-kittyPinkMid shadow-sm">
+            <span class="text-3xl">🎀</span>
+          </div>
+        </div>
+
+        <h3 class="font-pacifico text-2xl sm:text-3xl text-kittyRed text-center mb-6">
+          A Little Love Note For You
+        </h3>
+
+        <!-- Lined Paper Note Container -->
+        <div class="bg-[#FFF5F8] border-2 border-dashed border-kittyPinkHot rounded-2xl p-5 sm:p-8 shadow-inner relative">
+          <p class="font-caveat font-bold text-2xl sm:text-3xl text-kittyRed mb-4">
+            <span class="gf-name-display">My Jaanuuuu</span>,
+          </p>
+
+          <p id="love-letter-body" class="text-lg sm:text-xl text-kittyBrown whitespace-pre-wrap break-words" style="font-family: 'Sniglet', 'Bubblegum Sans', 'Fredoka', cursive, sans-serif; letter-spacing: 0.015em; line-height: 1.75;">
+First of all HAPPIESTT BIRTHDAYYAYAY JAAANUUUU I CANT EXPLAIN HOW MUCH HAPPI I AMMMMMM ITS YO BIRTHDAYYY BABYYSSS AAAWWWWWWWWW MWAHHAHAHAHAH I LOVEYIUSSSS JAANUUUUU....Since the day i met yiu theres never been a day where ive fallen asleep without yiu yk jaanu i always thank god i met you i legit wanna grow old with you, to see hum kaise change hotes and kaise hum sath rhtes itna sab ke bawajood bhis and to love all the versions of yiu jinhe mai abhi tk dekha nahi..I feel so lucky to have yiu babes TU IS THE ONLY WOMAN ILL BE CHOOSING IN EVERY LIFE OF MINE, YIU IS THE ONLY WOMAN I'LL BE GETTING MARRIED TO, TU IS THE ONLY WOMAN I WILL BE HAVING KIDS WITH,YOURE THE ONLY WOMAN JISKE SATH MEKO APNA YK APNE SE I MEAN BS TU AND MAI AND HUMARE PYARE PYARE BABIES KE SATH APNA GHAR BNANA, YIU IS THE ONLY WOMAN JISKE SATH MEKO DHER SAARI MEMORIES BNANI, TU IS THE ONLY WOMAN JISKE SATH IM GONNA AGREEE/DISAGREE WITH, AND LAST BUT NOT THE LEAST! TU IS THE ONLY ONE JISKE SATH MAI APNI POORI ZINDAGI KAATUNGAAAAAAAAA!!! I LEGIT LOVE YOU INFINITYYYY JAAANUUUU&lt;33333 MAY GOD PUNISH ME THOUSAND TIMES MORE FOR EVERY TEAR JO MAINE TERI PYAARI PYAARI SI EYES ME LAAYI AND HAR WOH TIMES WHERE I HURT YOU A LOT LIKE BROO TU ITNI PYAARI AWHWHWHWWHWH I SHOULD JS KEEP YIU HAPPY ALL THE TIME BUT I MESS UP SOMETIMES BUT ALL THESE THINGS LIKE WHATEVER I DO I DO IT FOR YIU AND YES I MEAN IT WHEN I SAY IT... gimme yiur bad adys, give mi your good days, give me your happi and give mi your sad, i want to love you, like all of you.. dont js give mi your smile give me your tears too, dont js tell me your dreams and what drives yiu tell mi your nightmares and the things that hold yiu back, jaanu, give mi your body, but also show me your scars, mai yaha bs tera haath pakad ke saari zindagi chlne ke liye nahi but uske sath mai teko understand krne ko bhi hu re.. Ill pick yiu up ill brace your fall, dont js let me walk beside yiu in da sunshine, but also let me hold yiu through the storm, give me all of yiu,let me love yiu true, every single piece that makes yiu "yiu" yk jaanu ive written a shayari for yiu.. mene na bht mehnat se words jodi and came out with a shayari okays so here it goes: Tum kajal nahi lagaogi toh bhi chalega, kyuki tumhari aankhein bina kaajal ke hi chamchamaati hai. Gajra tumhare liye bana hi nahi priye, tumhe toh yeh bikhri zulfein sajaati hai, yeh sajna sawarna tum nahi karogi toh bhi chalega kyuki mujhe woh sadhaaran si ladki aur bhi zyada pasand aati hai..... *but issoke jaanu hum fas fas apni education tab taks complete karing uske baads shaadis krenge toh hum ek dusre ke sath hi karenge kyu haina meri jaan?* AAAAAAAAAAAAAA I CANT EXPLAIN MY HAPPINESS FOR YIU JAANU SO HAPPI HAPPI BIRTHDAYYAYAYYA MY LOVE  YOURE THE BESTTTT I COULD NEVER GET ANY GIRL BETTER THAN YIU &lt;3333 AAAAAAAAAAAA LOVEYIUU JAAANU I LOVEYIUU SOOO MUCH PICHLE BAARIS WE MET NEW NEW SO I DIDNT GET MUCH TIME TO CELEBRATE YOUR BDAYY BUT NOW AB TEM BHI HAI AUR TU BHIIII MWAHHAWHAHAHAHHA&lt;3 AT THE END OF THIS NOTE I JS WANNA SAY KI ENJOY YOUR DAYYYY TO THE FULLEST AND BS AAJ KA HI KYUS ROZ JIYA KAR KHULKE JAISE HUM LOG KRTE KEEP SLAYING JAANUS IM PROUD OF YIU WITH EVERYTHING YIU DO FILHALTCTCTCTC ENJOY YOUR DAYYYYY&lt;3
+          </p>
+
+          <div class="mt-6 text-right">
+            <p class="font-caveat font-bold text-xl sm:text-2xl text-kittyPinkHot">
+              Forever &amp; Always Yours,
+            </p>
+            <p id="sender-name-display" class="font-pacifico text-xl sm:text-2xl text-kittyRed mt-1">
+              Yours Forever, Tera apna Simyak Niggesh!!!💗💗
+            </p>
+          </div>
+        </div>
+
+        <!-- Copy Love Note Action -->
+        <div class="mt-5 flex justify-center">
+          <button onclick="copyLoveLetter()" class="kawaii-btn-pink bg-kittyPinkLight hover:bg-kittyPink text-kittyBrown font-fredoka font-semibold text-xs sm:text-sm px-4 py-2 rounded-full border-2 border-kittyPinkMid flex items-center gap-2">
+            <span>📋</span>
+            <span>Copy Love Letter Text</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. INTERACTIVE "6 LITTLE LOVE ENVELOPES" COUPONS -->
+      <section class="lace-card rounded-[2rem] p-6 sm:p-10">
+        <div class="text-center mb-6">
+          <span class="inline-block bg-kittyPinkLight text-kittyRed font-fredoka font-semibold px-4 py-1 rounded-full text-xs sm:text-sm border border-kittyPinkMid mb-2">
+            🎁 Tap To Open Your Birthday Notes 🎁
+          </span>
+          <h3 class="font-fredoka font-bold text-2xl sm:text-3xl text-kittyBrown">
+            6 Little Love Envelopes For You
+          </h3>
+          <p class="font-quicksand font-semibold text-sm text-kittyBrown/80 mt-1">
+            Tap each kawaii gift envelope below to reveal a special message from my heart! 💌
+          </p>
+        </div>
+
+        <!-- Coupons Grid -->
+        <div id="coupons-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 items-start">
+          <!-- Cards populated dynamically via JS -->
+        </div>
+      </section>
+
+      <!-- Footer Signature -->
+      <footer class="text-center pt-4 pb-8">
+        <div class="inline-flex items-center gap-2 bg-kittyCream/90 px-5 py-2.5 rounded-full border-2 border-kittyPinkMid shadow-sm">
+          <span>🎀</span>
+          <p class="font-fredoka font-semibold text-xs sm:text-sm text-kittyBrown">
+            Made with extra love & strawberry sweetness for <span class="gf-name-display text-kittyRed">My Jaanuuuu</span>
+          </p>
+          <span>💖</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       JAVASCRIPT: INTERACTIVITY, WEB AUDIO MUSIC BOX & CONFETTI
+  ========================================================== -->
+  <script>
+    /* -----------------------------------------------------------
+       1. STATE & DEFAULT CONFIGURATION
+    ----------------------------------------------------------- */
+    const DEFAULT_STATE = {
+      gfName: "My Jaanuuuu",
+      senderName: "Yours Forever, Tera apna Simyak Niggesh!!!💗💗",
+      loveMessage: `First of all HAPPIESTT BIRTHDAYYAYAY JAAANUUUU I CANT EXPLAIN HOW MUCH HAPPI I AMMMMMM ITS YO BIRTHDAYYY BABYYSSS AAAWWWWWWWWW MWAHHAHAHAHAH I LOVEYIUSSSS JAANUUUUU....Since the day i met yiu theres never been a day where ive fallen asleep without yiu yk jaanu i always thank god i met you i legit wanna grow old with you, to see hum kaise change hotes and kaise hum sath rhtes itna sab ke bawajood bhis and to love all the versions of yiu jinhe mai abhi tk dekha nahi..I feel so lucky to have yiu babes TU IS THE ONLY WOMAN ILL BE CHOOSING IN EVERY LIFE OF MINE, YIU IS THE ONLY WOMAN I'LL BE GETTING MARRIED TO, TU IS THE ONLY WOMAN I WILL BE HAVING KIDS WITH,YOURE THE ONLY WOMAN JISKE SATH MEKO APNA YK APNE SE I MEAN BS TU AND MAI AND HUMARE PYARE PYARE BABIES KE SATH APNA GHAR BNANA, YIU IS THE ONLY WOMAN JISKE SATH MEKO DHER SAARI MEMORIES BNANI, TU IS THE ONLY WOMAN JISKE SATH IM GONNA AGREEE/DISAGREE WITH, AND LAST BUT NOT THE LEAST! TU IS THE ONLY ONE JISKE SATH MAI APNI POORI ZINDAGI KAATUNGAAAAAAAAA!!! I LEGIT LOVE YOU INFINITYYYY JAAANUUUU<33333 MAY GOD PUNISH ME THOUSAND TIMES MORE FOR EVERY TEAR JO MAINE TERI PYAARI PYAARI SI EYES ME LAAYI AND HAR WOH TIMES WHERE I HURT YOU A LOT LIKE BROO TU ITNI PYAARI AWHWHWHWWHWH I SHOULD JS KEEP YIU HAPPY ALL THE TIME BUT I MESS UP SOMETIMES BUT ALL THESE THINGS LIKE WHATEVER I DO I DO IT FOR YIU AND YES I MEAN IT WHEN I SAY IT... gimme yiur bad adys, give mi your good days, give me your happi and give mi your sad, i want to love you, like all of you.. dont js give mi your smile give me your tears too, dont js tell me your dreams and what drives yiu tell mi your nightmares and the things that hold yiu back, jaanu, give mi your body, but also show me your scars, mai yaha bs tera haath pakad ke saari zindagi chlne ke liye nahi but uske sath mai teko understand krne ko bhi hu re.. Ill pick yiu up ill brace your fall, dont js let me walk beside yiu in da sunshine, but also let me hold yiu through the storm, give me all of yiu,let me love yiu true, every single piece that makes yiu "yiu" yk jaanu ive written a shayari for yiu.. mene na bht mehnat se words jodi and came out with a shayari okays so here it goes: Tum kajal nahi lagaogi toh bhi chalega, kyuki tumhari aankhein bina kaajal ke hi chamchamaati hai. Gajra tumhare liye bana hi nahi priye, tumhe toh yeh bikhri zulfein sajaati hai, yeh sajna sawarna tum nahi karogi toh bhi chalega kyuki mujhe woh sadhaaran si ladki aur bhi zyada pasand aati hai..... *but issoke jaanu hum fas fas apni education tab taks complete karing uske baads shaadis krenge toh hum ek dusre ke sath hi karenge kyu haina meri jaan?* AAAAAAAAAAAAAA I CANT EXPLAIN MY HAPPINESS FOR YIU JAANU SO HAPPI HAPPI BIRTHDAYYAYAYYA MY LOVE  YOURE THE BESTTTT I COULD NEVER GET ANY GIRL BETTER THAN YIU <3333 AAAAAAAAAAAA LOVEYIUU JAAANU I LOVEYIUU SOOO MUCH PICHLE BAARIS WE MET NEW NEW SO I DIDNT GET MUCH TIME TO CELEBRATE YOUR BDAYY BUT NOW AB TEM BHI HAI AUR TU BHIIII MWAHHAWHAHAHAHHA<3 AT THE END OF THIS NOTE I JS WANNA SAY KI ENJOY YOUR DAYYYY TO THE FULLEST AND BS AAJ KA HI KYUS ROZ JIYA KAR KHULKE JAISE HUM LOG KRTE KEEP SLAYING JAANUS IM PROUD OF YIU WITH EVERYTHING YIU DO FILHALTCTCTCTC ENJOY YOUR DAYYYYY<3`
+    };
+
+    const COUPON_ITEMS = [
+      {
+        id: 1,
+        icon: "💌",
+        frontTitle: "Tap to Open Envelope #1",
+        message: "Smile krti reh jaanu teri smile is the cutesttt and so are u ILY<3"
+      },
+      {
+        id: 2,
+        icon: "💖",
+        frontTitle: "Tap to Open Envelope #2",
+        message: "Youre my always forever and ill always choose and prioritize you over anything."
+      },
+      {
+        id: 3,
+        icon: "🎀",
+        frontTitle: "Tap to Open Envelope #3",
+        message: "I hope this small act of mine made u feel loved enough cuz i know most of the time mess up everything but still u are able to manage tho thats so lovely of you i love yiu soo much jaanuuuuu💓."
+      },
+      {
+        id: 4,
+        icon: "🌸",
+        frontTitle: "Tap to Open Envelope #4",
+        message: "I love being uss like hum dono jaisa koi nahi hai jaanuu humare baad kitno ke rishte bane and kitno ke tute but hum dono still whi hai im so blessed to have yiu in my life"
+      },
+      {
+        id: 5,
+        icon: "💍",
+        frontTitle: "Tap to Open Envelope #5",
+        message: "im gonna marry yiu one day and tujhe jaanu inn sab se dur lejaunga jaha teko koi rok tok nahi hogi kisi bhi cheez ki."
+      },
+      {
+        id: 6,
+        icon: "🎁",
+        frontTitle: "Tap to Open Envelope #6",
+        message: "i hope you like the gifts i sent yiu and this is the 2nd birthday tera jo mai tere sath celebrate kr rha pehle wale me hum bs ache friends the pr ab toh we're each others lives so i js wanted to make your day a lil bit special ik im not reallu funny but i try to act funny js for yiu and baaki sb kuch bhi i always try to be a better version of me only for you jaanu i hope this makes your day better!!!!<3"
+      }
+    ];
+
+    let cardState = { ...DEFAULT_STATE };
+    let candlesLit = [true, true, true];
+    let isPresentationMode = false;
+
+    /* -----------------------------------------------------------
+       2. INITIALIZATION & AMBIENT FLOATING HEARTS/BOWS
+    ----------------------------------------------------------- */
+    window.addEventListener("DOMContentLoaded", () => {
+      loadSavedState();
+      renderCardText();
+      renderCoupons();
+      loadMemoriesGallery();
+      renderMemoriesGallery();
+      spawnBackgroundFloaters();
+      resizeConfettiCanvas();
+    });
+
+    function spawnBackgroundFloaters() {
+      const container = document.getElementById("floating-bg");
+      const symbols = ["🎀", "✨", "💖", "🌸", "🍓", "💕"];
+      const count = 18;
+
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement("div");
+        el.className = "bg-floater select-none";
+        el.textContent = symbols[i % symbols.length];
+        el.style.left = `${Math.random() * 96}vw`;
+        el.style.fontSize = `${14 + Math.random() * 14}px`;
+        el.style.animationDuration = `${12 + Math.random() * 14}s`;
+        el.style.animationDelay = `${-Math.random() * 20}s`;
+        container.appendChild(el);
+      }
+    }
+
+    /* -----------------------------------------------------------
+       3. WEB AUDIO API: KAWAII MUSIC BOX & SOUND EFFECTS
+    ----------------------------------------------------------- */
+    let audioCtx = null;
+    let isMusicPlaying = false;
+    let musicTimeout = null;
+    let noteIndex = 0;
+
+    // "Happy Birthday" melody notes (Frequency in Hz, Duration in beats)
+    const HAPPY_BIRTHDAY_MELODY = [
+      { f: 261.63, d: 0.75 }, { f: 261.63, d: 0.25 }, { f: 293.66, d: 1.0 }, { f: 261.63, d: 1.0 }, { f: 349.23, d: 1.0 }, { f: 329.63, d: 2.0 },
+      { f: 261.63, d: 0.75 }, { f: 261.63, d: 0.25 }, { f: 293.66, d: 1.0 }, { f: 261.63, d: 1.0 }, { f: 392.00, d: 1.0 }, { f: 349.23, d: 2.0 },
+      { f: 261.63, d: 0.75 }, { f: 261.63, d: 0.25 }, { f: 523.25, d: 1.0 }, { f: 440.00, d: 1.0 }, { f: 349.23, d: 1.0 }, { f: 329.63, d: 1.0 }, { f: 293.66, d: 2.0 },
+      { f: 466.16, d: 0.75 }, { f: 466.16, d: 0.25 }, { f: 440.00, d: 1.0 }, { f: 349.23, d: 1.0 }, { f: 392.00, d: 1.0 }, { f: 349.23, d: 2.2 }
+    ];
+
+    function ensureAudioContext() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+    }
+
+    // Plays a delicate bell-like music box tone
+    function playMusicBoxTone(freq, durationSec) {
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+
+      const osc1 = audioCtx.createOscillator();
+      const osc2 = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc1.type = "sine";
+      osc1.frequency.setValueAtTime(freq * 2, now);
+
+      osc2.type = "triangle";
+      osc2.frequency.setValueAtTime(freq * 4, now);
+
+      const harmonicGain = audioCtx.createGain();
+      harmonicGain.gain.setValueAtTime(0.06, now);
+
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.16, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + durationSec * 1.4);
+
+      osc1.connect(gain);
+      osc2.connect(harmonicGain);
+      harmonicGain.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc1.start(now);
+      osc2.start(now);
+      osc1.stop(now + durationSec * 1.5);
+      osc2.stop(now + durationSec * 1.5);
+    }
+
+    function scheduleNextNote() {
+      if (!isMusicPlaying) return;
+      const note = HAPPY_BIRTHDAY_MELODY[noteIndex];
+      const tempoBeat = 0.42;
+      const duration = note.d * tempoBeat;
+
+      playMusicBoxTone(note.f, duration);
+
+      noteIndex = (noteIndex + 1) % HAPPY_BIRTHDAY_MELODY.length;
+      musicTimeout = setTimeout(scheduleNextNote, duration * 1000);
+    }
+
+    function toggleMusicBox(forceStart = false) {
+      try {
+        ensureAudioContext();
+        const btn = document.getElementById("music-toggle-btn");
+        const label = document.getElementById("music-btn-label");
+
+        if (forceStart && isMusicPlaying) return;
+
+        isMusicPlaying = forceStart ? true : !isMusicPlaying;
+
+        if (isMusicPlaying) {
+          btn.classList.add("music-playing", "bg-kittyPinkMid");
+          label.textContent = "Pause Music";
+          scheduleNextNote();
+        } else {
+          btn.classList.remove("music-playing", "bg-kittyPinkMid");
+          label.textContent = "Play Music";
+          clearTimeout(musicTimeout);
+        }
+      } catch (err) {
+        console.warn("Audio playback requires user interaction:", err);
+      }
+    }
+
+    function playSparkleChime() {
+      try {
+        ensureAudioContext();
+        const notes = [523.25, 659.25, 783.99, 1046.50, 1318.51];
+        notes.forEach((freq, idx) => {
+          setTimeout(() => playMusicBoxTone(freq, 0.45), idx * 75);
+        });
+      } catch (e) {}
+    }
+
+    function playBlowPuffSound() {
+      try {
+        ensureAudioContext();
+        const bufferSize = audioCtx.sampleRate * 0.35;
+        const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+          data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.35));
+        }
+
+        const noise = audioCtx.createBufferSource();
+        noise.buffer = buffer;
+
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(550, audioCtx.currentTime);
+
+        const gain = audioCtx.createGain();
+        gain.gain.setValueAtTime(0.25, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.35);
+
+        noise.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioCtx.destination);
+        noise.start();
+      } catch (e) {}
+    }
+
+    /* -----------------------------------------------------------
+       4. ENVELOPE INTRO INTERACTION
+    ----------------------------------------------------------- */
+    let envelopeOpened = false;
+
+    function openEnvelope() {
+      if (envelopeOpened) return;
+      envelopeOpened = true;
+
+      const envelope = document.getElementById("envelope-container");
+      const introScreen = document.getElementById("intro-screen");
+      const mainCard = document.getElementById("main-card");
+
+      envelope.classList.add("envelope-open");
+      playSparkleChime();
+      launchConfettiBurst(90);
+
+      setTimeout(() => {
+        toggleMusicBox(true);
+      }, 450);
+
+      setTimeout(() => {
+        introScreen.style.opacity = "0";
+        introScreen.style.pointerEvents = "none";
+        mainCard.classList.remove("hidden");
+
+        requestAnimationFrame(() => {
+          mainCard.style.opacity = "1";
+        });
+
+        setTimeout(() => {
+          introScreen.style.display = "none";
+        }, 700);
+      }, 1150);
+    }
+
+    /* -----------------------------------------------------------
+       5. INTERACTIVE BIRTHDAY CAKE & CANDLE BLOWING
+    ----------------------------------------------------------- */
+    function blowSingleCandle(index) {
+      if (!candlesLit[index]) return;
+      candlesLit[index] = false;
+
+      playBlowPuffSound();
+      extinguishCandleVisuals(index);
+      checkAllCandlesOut();
+    }
+
+    function blowAllCandles() {
+      if (candlesLit.every(lit => !lit)) return;
+      playBlowPuffSound();
+
+      candlesLit.forEach((lit, idx) => {
+        if (lit) {
+          candlesLit[idx] = false;
+          setTimeout(() => extinguishCandleVisuals(idx), idx * 120);
+        }
+      });
+
+      setTimeout(checkAllCandlesOut, 380);
+    }
+
+    function extinguishCandleVisuals(index) {
+      const flame = document.getElementById(`flame-${index}`);
+      const smokeGroup = document.getElementById(`smoke-${index}`);
+      const xCoords = [138, 180, 222];
+      const yCoords = [52, 44, 52];
+
+      if (flame) {
+        flame.style.display = "none";
+      }
+
+      if (smokeGroup) {
+        smokeGroup.innerHTML = `
+          <circle cx="${xCoords[index]}" cy="${yCoords[index]}" r="5" fill="#D8D8D8" class="smoke-puff" />
+          <circle cx="${xCoords[index] + 4}" cy="${yCoords[index] - 6}" r="4" fill="#E8E8E8" class="smoke-puff" style="animation-delay: 0.15s" />
+        `;
+      }
+    }
+
+    function checkAllCandlesOut() {
+      if (candlesLit.every(lit => !lit)) {
+        const banner = document.getElementById("wish-revealed-banner");
+        const blowBtn = document.getElementById("blow-candles-btn");
+        const relightBtn = document.getElementById("relight-candles-btn");
+        const instruction = document.getElementById("cake-instruction");
+
+        banner.classList.remove("hidden");
+        requestAnimationFrame(() => {
+          banner.classList.remove("scale-95", "opacity-0");
+          banner.classList.add("scale-100", "opacity-100");
+        });
+
+        blowBtn.classList.add("hidden");
+        relightBtn.classList.remove("hidden");
+        instruction.textContent = "Your wish has been sent up to the stars! 🌟";
+
+        playSparkleChime();
+        launchConfettiBurst(130);
+      }
+    }
+
+    function relightCandles() {
+      candlesLit = [true, true, true];
+      [0, 1, 2].forEach(idx => {
+        const flame = document.getElementById(`flame-${idx}`);
+        const smokeGroup = document.getElementById(`smoke-${idx}`);
+        if (flame) flame.style.display = "block";
+        if (smokeGroup) smokeGroup.innerHTML = "";
+      });
+
+      const banner = document.getElementById("wish-revealed-banner");
+      const blowBtn = document.getElementById("blow-candles-btn");
+      const relightBtn = document.getElementById("relight-candles-btn");
+      const instruction = document.getElementById("cake-instruction");
+
+      banner.classList.add("hidden", "scale-95", "opacity-0");
+      blowBtn.classList.remove("hidden");
+      relightBtn.classList.add("hidden");
+      instruction.textContent = "Tap each candle flame or press the button below to make your wish come true! 🎂";
+    }
+
+    /* -----------------------------------------------------------
+       6. 6 LITTLE LOVE ENVELOPES / COUPONS
+    ----------------------------------------------------------- */
+    function renderCoupons() {
+      const grid = document.getElementById("coupons-grid");
+      grid.innerHTML = "";
+
+      COUPON_ITEMS.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "coupon-card cursor-pointer rounded-2xl border-2 border-kittyPinkMid bg-kittyPinkLight/70 p-5 text-center shadow-sm relative overflow-hidden select-none transition-all duration-300";
+        card.dataset.revealed = "false";
+
+        card.innerHTML = `
+          <!-- Closed State -->
+          <div class="coupon-front flex flex-col items-center justify-center py-3">
+            <div class="w-14 h-14 rounded-full bg-kittyCream border-2 border-kittyPinkMid flex items-center justify-center text-3xl shadow-sm mb-2">
+              ${item.icon}
+            </div>
+            <span class="font-fredoka font-bold text-kittyRed text-base sm:text-lg">
+              ${item.frontTitle}
+            </span>
+            <span class="mt-1 inline-block text-xs font-quicksand font-bold text-kittyBrown/70 bg-kittyCream px-3 py-0.5 rounded-full border border-kittyPink">
+              Tap to Unwrap 🎀
+            </span>
+          </div>
+
+          <!-- Revealed State -->
+          <div class="coupon-back hidden flex-col items-center justify-center text-center space-y-3 py-1">
+            <div class="flex items-center justify-center gap-2">
+              <span class="text-xl">${item.icon}</span>
+              <span class="font-fredoka font-bold text-xs sm:text-sm text-kittyRed uppercase tracking-wider">
+                Envelope #${item.id}
+              </span>
+            </div>
+            <div class="bg-kittyCream border-2 border-dashed border-kittyPinkHot rounded-xl p-4 w-full shadow-inner">
+              <p class="font-quicksand font-semibold text-sm sm:text-base text-kittyBrown leading-relaxed break-words">
+                ${item.message}
+              </p>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener("click", () => {
+          if (card.dataset.revealed === "true") return;
+          card.dataset.revealed = "true";
+          card.classList.add("revealed");
+          if (item.id === 6) {
+            card.classList.add("sm:col-span-2");
+          }
+          card.querySelector(".coupon-front").classList.add("hidden");
+          card.querySelector(".coupon-back").classList.remove("hidden");
+          card.querySelector(".coupon-back").classList.add("flex");
+
+          playSparkleChime();
+          launchConfettiBurst(35);
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    /* -----------------------------------------------------------
+       6.5. OUR CUTE MEMORIES GALLERY (15 POLAROID SLOTS)
+    ----------------------------------------------------------- */
+    const GALLERY_STORAGE_KEY = "kawaii_kitty_memories_gallery_v1";
+    const GALLERY_MAX_SLOTS = 15;
+    let galleryPhotos = Array(GALLERY_MAX_SLOTS).fill(null);
+    let activeGallerySlotIndex = null;
+
+    const POLAROID_TILTS = [
+      "-rotate-2", "rotate-1", "-rotate-1", "rotate-2", "-rotate-2",
+      "rotate-1", "-rotate-2", "rotate-2", "-rotate-1", "rotate-1",
+      "-rotate-1", "rotate-2", "-rotate-2", "rotate-1", "-rotate-2"
+    ];
+
+    const POLAROID_CAPTIONS = [
+      "💗", "🎀", "✨", "🌸", "💖",
+      "💕", "🍓", "🎂", "🦋", "🌷",
+      "💍", "🌟", "🧸", "💝", "👑"
+    ];
+
+    function loadMemoriesGallery() {
+      try {
+        const saved = localStorage.getItem(GALLERY_STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) {
+            galleryPhotos = Array(GALLERY_MAX_SLOTS)
+              .fill(null)
+              .map((_, i) => parsed[i] || null);
+          }
+        }
+      } catch (err) {
+        console.warn("Could not load gallery photos from localStorage:", err);
+      }
+    }
+
+    function saveMemoriesGallery() {
+      try {
+        localStorage.setItem(GALLERY_STORAGE_KEY, JSON.stringify(galleryPhotos));
+      } catch (err) {
+        console.warn("Could not save gallery photos to localStorage:", err);
+        showToast("🎀", "Storage full! Try smaller photos.");
+      }
+    }
+
+    function getFilledGalleryCount() {
+      return galleryPhotos.filter(Boolean).length;
+    }
+
+    function updateGalleryHeaderUI() {
+      const filledCount = getFilledGalleryCount();
+      const counterPill = document.getElementById("gallery-counter-pill");
+      const uploadBtn = document.getElementById("gallery-upload-btn");
+      const uploadLabel = document.getElementById("gallery-upload-label");
+
+      if (counterPill) {
+        counterPill.textContent = `${filledCount} / ${GALLERY_MAX_SLOTS} photos`;
+      }
+
+      if (uploadBtn && uploadLabel) {
+        if (filledCount >= GALLERY_MAX_SLOTS) {
+          uploadLabel.textContent = "All 15 spots filled! 💖";
+          uploadBtn.classList.remove("bg-kittyRed", "text-white");
+          uploadBtn.classList.add("bg-kittyPink", "text-kittyBrown", "cursor-default");
+        } else {
+          uploadLabel.textContent = "Add Photos (up to 15)";
+          uploadBtn.classList.add("bg-kittyRed", "text-white");
+          uploadBtn.classList.remove("bg-kittyPink", "text-kittyBrown", "cursor-default");
+        }
+      }
+    }
+
+    function renderMemoriesGallery() {
+      const grid = document.getElementById("memories-gallery-grid");
+      if (!grid) return;
+
+      grid.innerHTML = "";
+
+      galleryPhotos.forEach((imgData, idx) => {
+        const tiltClass = POLAROID_TILTS[idx % POLAROID_TILTS.length];
+        const caption = POLAROID_CAPTIONS[idx % POLAROID_CAPTIONS.length];
+
+        const slot = document.createElement("div");
+        slot.className = `group relative bg-kittyCream p-2 pb-6 rounded-xl border-2 border-kittyPinkMid shadow-md transition-all duration-300 ease-out cursor-pointer hover:scale-105 hover:rotate-0 hover:z-10 hover:shadow-xl hover:border-kittyPinkHot ${tiltClass}`;
+        slot.onclick = () => triggerGallerySingleUpload(idx);
+
+        // Decorative mini washi tape on top
+        const tape = document.createElement("div");
+        tape.className = "pointer-events-none absolute -top-2 left-1/2 -translate-x-1/2 w-10 h-3 rounded-sm bg-kittyPink/80 border border-white/80 shadow-sm z-10";
+        slot.appendChild(tape);
+
+        if (imgData) {
+          // Remove "✕" Button
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.title = "Remove photo";
+          removeBtn.className = "absolute top-1 right-1 z-20 w-6 h-6 rounded-full bg-kittyRed text-white font-bold text-xs flex items-center justify-center shadow-md border border-white opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity hover:scale-110";
+          removeBtn.textContent = "✕";
+          removeBtn.onclick = (e) => {
+            e.stopPropagation();
+            removeGalleryPhoto(idx);
+          };
+          slot.appendChild(removeBtn);
+
+          // Image Preview Container
+          const imgWrap = document.createElement("div");
+          imgWrap.className = "w-full aspect-square rounded-lg overflow-hidden bg-kittyPinkLight border border-kittyPink";
+          const img = document.createElement("img");
+          img.src = imgData;
+          img.alt = `Memory ${idx + 1}`;
+          img.className = "w-full h-full object-cover transition-transform duration-300 group-hover:scale-105";
+          imgWrap.appendChild(img);
+          slot.appendChild(imgWrap);
+        } else {
+          // Empty Upload Placeholder
+          const placeholder = document.createElement("div");
+          placeholder.className = "w-full aspect-square rounded-lg bg-[#FFF5F8] border-2 border-dashed border-kittyPinkMid flex flex-col items-center justify-center text-center p-2 transition-colors group-hover:bg-kittyPinkLight group-hover:border-kittyPinkHot";
+          placeholder.innerHTML = `
+            <span class="text-xl sm:text-2xl mb-1 opacity-80">📷</span>
+            <span class="font-fredoka font-semibold text-[11px] sm:text-xs text-kittyRed/80 leading-tight">
+              Tap to add<br/>photo
+            </span>
+          `;
+          slot.appendChild(placeholder);
+        }
+
+        // Polaroid Bottom Caption
+        const cap = document.createElement("p");
+        cap.className = "font-caveat font-bold text-sm text-kittyBrown text-center mt-1.5 leading-none truncate";
+        cap.textContent = caption;
+        slot.appendChild(cap);
+
+        grid.appendChild(slot);
+      });
+
+      updateGalleryHeaderUI();
+    }
+
+    function triggerGalleryMultiUpload() {
+      if (getFilledGalleryCount() >= GALLERY_MAX_SLOTS) {
+        showToast("💖", "All 15 spots filled! Tap any photo to replace it.");
+        return;
+      }
+      const input = document.getElementById("gallery-multi-input");
+      if (input) {
+        input.value = "";
+        input.click();
+      }
+    }
+
+    function triggerGallerySingleUpload(index) {
+      activeGallerySlotIndex = index;
+      const input = document.getElementById("gallery-single-input");
+      if (input) {
+        input.value = "";
+        input.click();
+      }
+    }
+
+    function handleGallerySingleUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file || activeGallerySlotIndex === null) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        galleryPhotos[activeGallerySlotIndex] = e.target.result;
+        saveMemoriesGallery();
+        renderMemoriesGallery();
+        showToast("📸", `Memory #${activeGallerySlotIndex + 1} saved!`);
+        activeGallerySlotIndex = null;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleGalleryMultiUpload(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+
+      let emptyIndices = [];
+      galleryPhotos.forEach((p, i) => {
+        if (!p) emptyIndices.push(i);
+      });
+
+      if (emptyIndices.length === 0) {
+        showToast("💖", "All 15 spots filled!");
+        return;
+      }
+
+      const filesToLoad = files.slice(0, emptyIndices.length);
+      let loadedCount = 0;
+
+      filesToLoad.forEach((file, idx) => {
+        const targetSlot = emptyIndices[idx];
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          galleryPhotos[targetSlot] = e.target.result;
+          loadedCount++;
+          if (loadedCount === filesToLoad.length) {
+            saveMemoriesGallery();
+            renderMemoriesGallery();
+            showToast("🎀", `Added ${loadedCount} cute photo${loadedCount > 1 ? "s" : ""}!`);
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function removeGalleryPhoto(index) {
+      galleryPhotos[index] = null;
+      saveMemoriesGallery();
+      renderMemoriesGallery();
+      showToast("🌸", "Photo removed from gallery.");
+    }
+
+    /* -----------------------------------------------------------
+       6.6. EXPORT FINAL SELF-CONTAINED HTML (BAKE ALL PHOTOS IN)
+    ----------------------------------------------------------- */
+    function exportFinalHtml() {
+      try {
+        showToast("💾", "Preparing your final index.html...");
+
+        // 1. Read saved gallery photos from localStorage
+        let savedGallery = [];
+        try {
+          const rawGallery = localStorage.getItem(GALLERY_STORAGE_KEY);
+          if (rawGallery) {
+            const parsed = JSON.parse(rawGallery);
+            if (Array.isArray(parsed)) savedGallery = parsed;
+          }
+        } catch (e) {
+          console.warn("Could not read gallery from localStorage:", e);
+        }
+
+        // Also check any saved 8 Polaroid frames around the love letter (if present)
+        const savedPolaroids = [];
+        try {
+          for (let i = 0; i < 8; i++) {
+            const val = localStorage.getItem(`polaroid_photo_${i}`) || localStorage.getItem(`polaroid-slot-${i}`);
+            if (val) savedPolaroids.push({ index: i, src: val });
+          }
+        } catch (e) {}
+
+        // 2. Clone the entire current DOM
+        const cloneDoc = document.documentElement.cloneNode(true);
+
+        // 3. Remove the temporary export button from the clone
+        const exportBtn = cloneDoc.querySelector("#export-final-html-btn");
+        if (exportBtn) exportBtn.remove();
+
+        // 4. Remove all file <input> upload elements from the clone
+        cloneDoc.querySelectorAll('input[type="file"]').forEach(el => el.remove());
+
+        // 5. Remove all hover delete/remove ('✕') buttons and click-to-upload attributes
+        cloneDoc.querySelectorAll('button[title="Remove photo"], .remove-photo-btn').forEach(btn => btn.remove());
+
+        // 6. Bake all saved gallery photos directly into the cloned gallery grid
+        const clonedGrid = cloneDoc.querySelector("#memories-gallery-grid");
+        if (clonedGrid && savedGallery.length > 0) {
+          const slots = clonedGrid.querySelectorAll(":scope > div");
+          slots.forEach((slot, idx) => {
+            const imgData = savedGallery[idx];
+            slot.removeAttribute("onclick");
+            slot.classList.remove("cursor-pointer");
+            if (imgData) {
+              const existingImg = slot.querySelector("img");
+              if (existingImg) {
+                existingImg.setAttribute("src", imgData);
+              } else {
+                const placeholder = slot.querySelector("div.border-dashed");
+                if (placeholder) {
+                  const imgWrap = document.createElement("div");
+                  imgWrap.className = "w-full aspect-square rounded-lg overflow-hidden bg-kittyPinkLight border border-kittyPink";
+                  const img = document.createElement("img");
+                  img.setAttribute("src", imgData);
+                  img.setAttribute("alt", `Memory ${idx + 1}`);
+                  img.className = "w-full h-full object-cover transition-transform duration-300 group-hover:scale-105";
+                  imgWrap.appendChild(img);
+                  placeholder.replaceWith(imgWrap);
+                }
+              }
+            }
+          });
+        }
+
+        // Bake any saved 8 surrounding Polaroid frame photos if present in DOM
+        savedPolaroids.forEach(({ index, src }) => {
+          const slot = cloneDoc.querySelector(`#polaroid-slot-${index}`);
+          if (slot) {
+            slot.removeAttribute("onclick");
+            slot.classList.remove("cursor-pointer");
+            const img = slot.querySelector("img");
+            if (img) img.setAttribute("src", src);
+          }
+        });
+
+        // 7. Inject a tiny readonly patch script so the cloned HTML keeps baked-in photos
+        //    and does not overwrite them with empty localStorage when opened by someone else
+        const scripts = cloneDoc.querySelectorAll("script");
+        scripts.forEach(s => {
+          if (s.textContent && s.textContent.includes("function exportFinalHtml()")) {
+            s.textContent = s.textContent
+              .replace(/renderMemoriesGallery\(\);/g, "/* readonly: photos baked into DOM */")
+              .replace(/function exportFinalHtml\([\s\S]*?\n    \}/, "/* export logic removed for final build */");
+          }
+        });
+
+        // 8. Serialize to a complete HTML string & trigger download as index.html
+        const finalHtmlString = "<!DOCTYPE html>\n" + cloneDoc.outerHTML;
+        const blob = new Blob([finalHtmlString], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "index.html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+        showToast("💖", "Final index.html downloaded! Ready to publish!");
+      } catch (err) {
+        console.error("Export failed:", err);
+        showToast("🎀", "Export failed. Please try again.");
+      }
+    }
+
+    /* -----------------------------------------------------------
+       7. STATE LOADING, RENDERING & CLIPBOARD COPY
+    ----------------------------------------------------------- */
+    function loadSavedState() {
+      try {
+        const saved = localStorage.getItem("kawaii_kitty_bday_card_v1");
+        if (saved) {
+          cardState = { ...DEFAULT_STATE, ...JSON.parse(saved) };
+        }
+      } catch (e) {}
+    }
+
+    function renderCardText() {
+      document.querySelectorAll(".gf-name-display").forEach(el => {
+        el.textContent = cardState.gfName;
+      });
+      document.getElementById("love-letter-body").textContent = cardState.loveMessage;
+      document.getElementById("sender-name-display").textContent = cardState.senderName;
+      document.title = `Happiest Birthday Jaaanuuuu<3 🎀`;
+    }
+
+    function copyLoveLetter() {
+      const fullText = `${cardState.gfName},\n\n${cardState.loveMessage}\n\nForever & Always Yours,\n${cardState.senderName}`;
+      const tempArea = document.createElement("textarea");
+      tempArea.value = fullText;
+      tempArea.style.position = "fixed";
+      tempArea.style.left = "-9999px";
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand("copy");
+        showToast("💌", "Love letter copied to clipboard!");
+      } catch (err) {
+        showToast("🎀", "Could not copy automatically.");
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    function togglePresentationMode() {
+      isPresentationMode = !isPresentationMode;
+      const fsLabel = document.getElementById("fs-label");
+      const fsIcon = document.getElementById("fs-icon");
+
+      if (isPresentationMode) {
+        fsLabel.textContent = "Exit View";
+        fsIcon.textContent = "🌸";
+        if (document.documentElement.requestFullscreen) {
+          document.documentElement.requestFullscreen().catch(() => {});
+        }
+        showToast("✨", "Presentation Mode enabled!");
+      } else {
+        fsLabel.textContent = "Fullscreen";
+        fsIcon.textContent = "✨";
+        if (document.fullscreenElement && document.exitFullscreen) {
+          document.exitFullscreen().catch(() => {});
+        }
+      }
+    }
+
+    function showToast(icon, message) {
+      const toast = document.getElementById("kawaii-toast");
+      document.getElementById("toast-icon").textContent = icon;
+      document.getElementById("toast-message").textContent = message;
+
+      toast.classList.remove("opacity-0", "-translate-y-6");
+      toast.classList.add("opacity-100", "translate-y-0");
+
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => {
+        toast.classList.add("opacity-0", "-translate-y-6");
+        toast.classList.remove("opacity-100", "translate-y-0");
+      }, 2800);
+    }
+
+    /* -----------------------------------------------------------
+       8. KAWAII HEART & STAR CONFETTI ENGINE
+    ----------------------------------------------------------- */
+    const confettiCanvas = document.getElementById("confetti-canvas");
+    const ctx = confettiCanvas.getContext("2d");
+    let confettiParticles = [];
+    let confettiAnimating = false;
+
+    function resizeConfettiCanvas() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeConfettiCanvas);
+
+    function launchConfettiBurst(count = 70) {
+      const colors = ["#FF2A55", "#FF69B4", "#FFB7C5", "#FFE1EC", "#FFD166", "#FFFDF9"];
+      const shapes = ["heart", "circle", "ribbon"];
+
+      for (let i = 0; i < count; i++) {
+        confettiParticles.push({
+          x: window.innerWidth * (0.2 + Math.random() * 0.6),
+          y: window.innerHeight * 0.45,
+          vx: (Math.random() - 0.5) * 14,
+          vy: -Math.random() * 12 - 4,
+          size: 7 + Math.random() * 7,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          shape: shapes[Math.floor(Math.random() * shapes.length)],
+          rotation: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.2,
+          alpha: 1
+        });
+      }
+
+      if (!confettiAnimating) {
+        confettiAnimating = true;
+        requestAnimationFrame(updateConfetti);
+      }
+    }
+
+    function drawHeartShape(ctx, size) {
+      ctx.beginPath();
+      const topCurveHeight = size * 0.3;
+      ctx.moveTo(0, topCurveHeight);
+      ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+      ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.4, 0, size);
+      ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.4, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+      ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    function updateConfetti() {
+      ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+
+      confettiParticles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.35;
+        p.vx *= 0.99;
+        p.rotation += p.vRot;
+        p.alpha -= 0.008;
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rotation);
+        ctx.globalAlpha = Math.max(0, p.alpha);
+        ctx.fillStyle = p.color;
+
+        if (p.shape === "heart") {
+          drawHeartShape(ctx, p.size * 1.3);
+        } else if (p.shape === "circle") {
+          ctx.beginPath();
+          ctx.arc(0, 0, p.size * 0.5, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+        }
+
+        ctx.restore();
+      });
+
+      confettiParticles = confettiParticles.filter(p => p.alpha > 0 && p.y < confettiCanvas.height + 30);
+
+      if (confettiParticles.length > 0) {
+        requestAnimationFrame(updateConfetti);
+      } else {
+        confettiAnimating = false;
+      }
+    }
+  </script>
+</body>
+</html>
